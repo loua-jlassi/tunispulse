@@ -1,0 +1,102 @@
+[
+  {
+    "id": "tunis_centre",
+    "name": "Tunis Centre",
+    "lat": 36.7992,
+    "lon": 10.171,
+    "capacity": 420,
+    "free_flow_kmh": 46,
+    "profile": "business",
+    "governorate": "Tunis"
+  },
+  {
+    "id": "lac_1",
+    "name": "Lac 1",
+    "lat": 36.8348,
+    "lon": 10.2326,
+    "capacity": 380,
+    "free_flow_kmh": 54,
+    "profile": "business",
+    "governorate": "Tunis"
+  },
+  {
+    "id": "lac_2",
+    "name": "Lac 2",
+    "lat": 36.8475,
+    "lon": 10.2684,
+    "capacity": 300,
+    "free_flow_kmh": 56,
+    "profile": "business",
+    "governorate": "Tunis"
+  },
+  {
+    "id": "ariana",
+    "name": "Ariana",
+    "lat": 36.8625,
+    "lon": 10.1956,
+    "capacity": 260,
+    "free_flow_kmh": 50,
+    "profile": "residential",
+    "governorate": "Ariana"
+  },
+  {
+    "id": "la_marsa",
+    "name": "La Marsa",
+    "lat": 36.8878,
+    "lon": 10.3236,
+    "capacity": 180,
+    "free_flow_kmh": 58,
+    "profile": "coastal",
+    "governorate": "Tunis"
+  },
+  {
+    "id": "carthage",
+    "name": "Carthage",
+    "lat": 36.8528,
+    "lon": 10.3233,
+    "capacity": 140,
+    "free_flow_kmh": 55,
+    "profile": "coastal",
+    "governorate": "Tunis"
+  },
+  {
+    "id": "ben_arous",
+    "name": "Ben Arous",
+    "lat": 36.7531,
+    "lon": 10.2282,
+    "capacity": 240,
+    "free_flow_kmh": 52,
+    "profile": "industrial",
+    "governorate": "Ben Arous"
+  },
+  {
+    "id": "rades",
+    "name": "Radès",
+    "lat": 36.7681,
+    "lon": 10.2753,
+    "capacity": 220,
+    "free_flow_kmh": 50,
+    "profile": "event",
+    "governorate": "Ben Arous"
+  },
+  {
+    "id": "megrine",
+    "name": "Mégrine",
+    "lat": 36.7669,
+    "lon": 10.234,
+    "capacity": 160,
+    "free_flow_kmh": 48,
+    "profile": "industrial",
+    "governorate": "Ben Arous"
+  },
+  {
+    "id": "manouba",
+    "name": "Manouba",
+    "lat": 36.81,
+    "lon": 10.0972,
+    "capacity": 150,
+    "free_flow_kmh": 52,
+    "profile": "residential",
+    "governorate": "Manouba"
+  }
+]

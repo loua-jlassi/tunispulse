@@ -1,0 +1,12 @@
+.venv/
+.tools/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+data/checkpoints/
+data/agg/
+data/raw/
+data/live/
+*.log
+.pids/

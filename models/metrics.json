@@ -1,0 +1,85 @@
+{
+  "days": 14,
+  "seed": 42,
+  "train_rows": 160580,
+  "test_rows": 40020,
+  "split": "temporel 80/20, sans mélange aléatoire",
+  "prediction": {
+    "model": "XGBoost",
+    "mae": 0.0131,
+    "rmse": 0.0268,
+    "baseline_mae": 0.0229,
+    "baseline_rmse": 0.0432,
+    "beats_baseline": true,
+    "top_features": [
+      {
+        "name": "profile_ahead",
+        "importance": 0.8717
+      },
+      {
+        "name": "profile_now",
+        "importance": 0.0422
+      },
+      {
+        "name": "load",
+        "importance": 0.0378
+      },
+      {
+        "name": "lag_load_1",
+        "importance": 0.0173
+      },
+      {
+        "name": "rain_mm",
+        "importance": 0.0067
+      },
+      {
+        "name": "avg_speed_kmh",
+        "importance": 0.0052
+      },
+      {
+        "name": "trend_15",
+        "importance": 0.0046
+      },
+      {
+        "name": "wind_kmh",
+        "importance": 0.0014
+      }
+    ]
+  },
+  "anomaly": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "alerts": 72,
+    "incidents": 15,
+    "matched_incidents": 15,
+    "median_delay_min": 0.0,
+    "per_type": {
+      "accident": {
+        "incidents": 6,
+        "detected": 6,
+        "recall": 1.0
+      },
+      "pollution": {
+        "incidents": 3,
+        "detected": 3,
+        "recall": 1.0
+      },
+      "panne_capteur": {
+        "incidents": 3,
+        "detected": 3,
+        "recall": 1.0
+      },
+      "evenement_local": {
+        "incidents": 3,
+        "detected": 3,
+        "recall": 1.0
+      }
+    }
+  },
+  "iforest": {
+    "contamination": 0.02,
+    "threshold": -0.03802787679405192,
+    "trained_on_normal_rows": 159063
+  }
+}

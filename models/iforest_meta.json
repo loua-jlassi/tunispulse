@@ -1,0 +1,11 @@
+{
+  "threshold": -0.03802787679405192,
+  "features": [
+    "avg_speed_kmh",
+    "vehicle_count",
+    "pm25",
+    "load",
+    "hour_sin",
+    "hour_cos"
+  ]
+}

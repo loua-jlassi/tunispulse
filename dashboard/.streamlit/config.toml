@@ -1,0 +1,16 @@
+[server]
+fileWatcherType = "none"
+headless = true
+address = "0.0.0.0"
+port = 8501
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#0B6E4F"
+backgroundColor = "#F7F6F2"
+secondaryBackgroundColor = "#EEF3EF"
+textColor = "#1C2421"
+font = "sans serif"

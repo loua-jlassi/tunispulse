@@ -1,0 +1,4 @@
+-r requirements-core.txt
+streamlit==1.40.2
+plotly==5.24.1
+pydeck==0.9.1
